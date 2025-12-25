@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of AI 结构安全与裂缝识别系统",
+  "description": "基于 Gemini 3 Flash 的智能结构安全评估系统，实现裂缝特征提取（长度、宽度、面积、位置）与三级安全等级自动评定。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
